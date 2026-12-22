@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PrognosAI • Engine health</title>
+    <meta
+      name="description"
+      content="Explore simulated turbofan fleets, cycle-level life estimates and sensor traces from NASA C-MAPSS."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/mark.svg" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#Overview"
+          ><img src="assets/mark.svg" alt="" />Prognos<span>AI</span
+          ><small>4.0</small></a
+        >
+        <nav></nav>
+        <div id="tools" class="row"></div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="top"></div>
+      <div id="view"><article>Loading engine records…</article></div>
+      <footer></footer>
+    </main>
+    <dialog aria-label="Details">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+      </form>
+      <div id="detail"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="icons.js"></script>
+    <script src="analytics.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
