@@ -1,0 +1,4 @@
+-r requirements.txt
+h5py==3.16.0
+torch==2.7.1
+xgboost==3.5.0
